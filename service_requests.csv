@@ -1,0 +1,41 @@
+request_text,category,priority
+Unable to log in to the student portal; password reset is not working,Account,Medium
+Please create an account for a new staff member,Account,Low
+My account is locked after several login attempts,Account,Medium
+I cannot access my profile to update contact details,Account,Low
+Urgent: all staff accounts are unable to sign in before exams,Account,High
+Please deactivate the account of a former employee,Account,Low
+Two factor authentication code is not arriving,Account,Medium
+A student account shows access denied to required course material,Account,Medium
+The internet is down across the entire office,Network,High
+Wi-Fi is slow in one classroom,Network,Medium
+Network connection drops repeatedly for several departments,Network,High
+Please provide Wi-Fi access for a new classroom,Network,Low
+The network printer cannot connect to the office network,Network,Medium
+One computer has no internet connection,Network,Medium
+The campus website is unreachable for everyone,Network,High
+Request to update the Wi-Fi password for a meeting room,Network,Low
+My laptop will not turn on and I have a presentation today,Hardware,High
+The keyboard on one desktop is not working,Hardware,Low
+The server is making unusual noise and may be overheating,Hardware,High
+Please arrange a replacement mouse for my workstation,Hardware,Low
+The projector in the lecture hall is not displaying anything during class,Hardware,High
+One monitor flickers occasionally,Hardware,Medium
+The office computer is running very slowly,Hardware,Medium
+Request an additional monitor for a new employee,Hardware,Low
+The attendance application crashes whenever I submit attendance,Software,High
+Please install the approved PDF reader on my computer,Software,Low
+The finance application is showing an incorrect total for multiple users,Software,High
+I cannot export a report from the management system,Software,Medium
+The browser displays an error when opening the college website,Software,Medium
+Please update the presentation software on my computer,Software,Low
+The application freezes when uploading a large document,Software,Medium
+A software licence is required for a new team member,Software,Low
+Water leakage has made the computer lab unsafe to use,Facility,High
+The classroom air conditioner is not working during a scheduled exam,Facility,High
+One classroom light is not working,Facility,Low
+Please arrange cleaning for the meeting room,Facility,Low
+The office door lock is damaged and the room cannot be secured,Facility,High
+A ceiling fan is making noise in one classroom,Facility,Medium
+The drinking water dispenser is not working,Facility,Medium
+Request an extra chair for the training room,Facility,Low
