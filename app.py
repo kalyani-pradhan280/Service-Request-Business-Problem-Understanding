@@ -8,7 +8,7 @@ st.set_page_config(page_title="AI Service Request Prioritisation", page_icon="ðŸ
 
 @st.cache_resource
 def load_models():
-    data = pd.read_csv("data/service_requests.csv")
+    data = pd.read_csv("service_requests.csv")
     category_model = Pipeline([
         ("tfidf", TfidfVectorizer(ngram_range=(1, 2), lowercase=True)),
         ("model", LogisticRegression(max_iter=1000, class_weight="balanced"))
