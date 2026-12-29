@@ -6,7 +6,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import accuracy_score, classification_report
 
-data = pd.read_csv("data/service_requests.csv")
+data = pd.read_csv("service_requests.csv")
 X_train, X_test, y_cat_train, y_cat_test, y_pri_train, y_pri_test = train_test_split(
     data["request_text"], data["category"], data["priority"],
     test_size=0.25, random_state=42, stratify=data["category"]
